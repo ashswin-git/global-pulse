@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:14:56.145Z",
+ "updated": "2026-11-29T13:20:31.628Z",
  "sources": {
   "news": {
    "ok": false,
@@ -8,28 +8,28 @@
   },
   "points": {
    "ok": false,
-   "error": "fetch failed",
+   "error": "non-JSON: Content-type: text/html; charset=utf-8\nServer: GDELT API Server 2.0\nAccess-Control-Allow-Origin: *\nTiming-Allow-Origin: ",
    "t": null
   },
   "gdacs": {
    "ok": true,
    "n": 80,
-   "t": "2026-11-29T01:14:56.145Z"
+   "t": "2026-11-29T13:20:31.628Z"
   },
   "quakes": {
    "ok": true,
-   "n": 83,
-   "t": "2026-11-29T01:14:56.145Z"
+   "n": 86,
+   "t": "2026-11-29T13:20:31.628Z"
   },
   "eonet": {
    "ok": true,
-   "n": 5,
-   "t": "2026-11-29T01:14:56.145Z"
+   "n": 4,
+   "t": "2026-11-29T13:20:31.628Z"
   },
   "conflict": {
    "ok": true,
-   "n": 67,
-   "t": "2026-11-29T01:14:56.145Z"
+   "n": 68,
+   "t": "2026-11-29T13:20:31.628Z"
   }
  }
 }
