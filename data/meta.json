@@ -1,35 +1,35 @@
 {
- "updated": "2026-11-28T16:51:22.549Z",
+ "updated": "2026-11-29T01:14:56.145Z",
  "sources": {
   "news": {
-   "ok": true,
-   "n": 250,
+   "ok": false,
+   "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us",
    "t": "2026-11-28T16:51:22.549Z"
   },
   "points": {
    "ok": false,
-   "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us",
+   "error": "fetch failed",
    "t": null
   },
   "gdacs": {
    "ok": true,
    "n": 80,
-   "t": "2026-11-28T16:51:22.549Z"
+   "t": "2026-11-29T01:14:56.145Z"
   },
   "quakes": {
    "ok": true,
-   "n": 77,
-   "t": "2026-11-28T16:51:22.549Z"
+   "n": 83,
+   "t": "2026-11-29T01:14:56.145Z"
   },
   "eonet": {
    "ok": true,
-   "n": 1,
-   "t": "2026-11-28T16:51:22.549Z"
+   "n": 5,
+   "t": "2026-11-29T01:14:56.145Z"
   },
   "conflict": {
    "ok": true,
-   "n": 68,
-   "t": "2026-11-28T16:51:22.549Z"
+   "n": 67,
+   "t": "2026-11-29T01:14:56.145Z"
   }
  }
 }
