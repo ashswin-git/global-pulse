@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T05:31:52.539Z",
+ "updated": "2026-12-21T17:53:07.298Z",
  "sources": {
   "news": {
-   "ok": false,
-   "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us",
-   "t": "2026-12-20T04:54:22.118Z"
+   "ok": true,
+   "n": 250,
+   "t": "2026-12-21T17:53:07.298Z"
   },
   "points": {
    "ok": false,
@@ -14,22 +14,22 @@
   "gdacs": {
    "ok": true,
    "n": 77,
-   "t": "2026-12-21T05:31:52.539Z"
+   "t": "2026-12-21T17:53:07.298Z"
   },
   "quakes": {
    "ok": true,
-   "n": 109,
-   "t": "2026-12-21T05:31:52.539Z"
+   "n": 105,
+   "t": "2026-12-21T17:53:07.298Z"
   },
   "eonet": {
    "ok": true,
    "n": 11,
-   "t": "2026-12-21T05:31:52.539Z"
+   "t": "2026-12-21T17:53:07.298Z"
   },
   "conflict": {
    "ok": true,
    "n": 67,
-   "t": "2026-12-21T05:31:52.539Z"
+   "t": "2026-12-21T17:53:07.298Z"
   }
  }
 }
