@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T05:55:43.366Z",
+ "updated": "2026-12-25T15:41:56.496Z",
  "sources": {
   "news": {
-   "ok": true,
-   "n": 250,
+   "ok": false,
+   "error": "fetch failed",
    "t": "2026-12-25T05:55:43.366Z"
   },
   "points": {
@@ -12,24 +12,24 @@
    "t": null
   },
   "gdacs": {
-   "ok": true,
-   "n": 76,
+   "ok": false,
+   "error": "fetch failed",
    "t": "2026-12-25T05:55:43.366Z"
   },
   "quakes": {
    "ok": true,
-   "n": 104,
-   "t": "2026-12-25T05:55:43.366Z"
+   "n": 97,
+   "t": "2026-12-25T15:41:56.496Z"
   },
   "eonet": {
-   "ok": true,
-   "n": 7,
+   "ok": false,
+   "error": "fetch failed",
    "t": "2026-12-25T05:55:43.366Z"
   },
   "conflict": {
    "ok": true,
-   "n": 69,
-   "t": "2026-12-25T05:55:43.366Z"
+   "n": 70,
+   "t": "2026-12-25T15:41:56.496Z"
   }
  }
 }
