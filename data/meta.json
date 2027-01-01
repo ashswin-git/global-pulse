@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:45:00.135Z",
+ "updated": "2027-01-01T22:14:34.346Z",
  "sources": {
   "news": {
    "ok": false,
@@ -8,28 +8,28 @@
   },
   "points": {
    "ok": false,
-   "error": "non-JSON: Content-type: text/html; charset=utf-8\nServer: GDELT API Server 2.0\nAccess-Control-Allow-Origin: *\nTiming-Allow-Origin: ",
+   "error": "HTTP 429 Please limit requests to one every 5 seconds or contact kalev.leetaru5@gmail.com for larger queries. All high-traffic us",
    "t": null
   },
   "gdacs": {
    "ok": true,
    "n": 77,
-   "t": "2027-01-01T12:45:00.135Z"
+   "t": "2027-01-01T22:14:34.346Z"
   },
   "quakes": {
    "ok": true,
    "n": 80,
-   "t": "2027-01-01T12:45:00.135Z"
+   "t": "2027-01-01T22:14:34.346Z"
   },
   "eonet": {
    "ok": true,
    "n": 0,
-   "t": "2027-01-01T12:45:00.135Z"
+   "t": "2027-01-01T22:14:34.346Z"
   },
   "conflict": {
    "ok": true,
-   "n": 68,
-   "t": "2027-01-01T12:45:00.135Z"
+   "n": 72,
+   "t": "2027-01-01T22:14:34.346Z"
   }
  }
 }
